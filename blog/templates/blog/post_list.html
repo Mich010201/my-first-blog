@@ -1,0 +1,270 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michelle Apungo | Psicóloga Clínica</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f8fa;
+    color:#333;
+}
+
+header{
+    background:#5B7C99;
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+nav{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:18px;
+    box-shadow:0px 2px 8px rgba(0,0,0,.1);
+}
+
+nav a{
+    text-decoration:none;
+    color:#5B7C99;
+    font-weight:bold;
+}
+
+.hero{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:center;
+    padding:60px;
+    gap:50px;
+}
+
+.hero img{
+    width:320px;
+    border-radius:20px;
+}
+
+.texto{
+    max-width:600px;
+}
+
+.texto h2{
+    color:#5B7C99;
+    margin-bottom:20px;
+}
+
+.texto p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.boton{
+    display:inline-block;
+    background:#5B7C99;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:30px;
+    margin-top:20px;
+}
+
+section{
+    padding:60px;
+}
+
+.titulo{
+    text-align:center;
+    color:#5B7C99;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#5B7C99;
+    margin-bottom:15px;
+}
+
+.formulario{
+    max-width:600px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+button{
+    background:#5B7C99;
+    color:white;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    width:100%;
+    font-size:18px;
+    cursor:pointer;
+}
+
+footer{
+    background:#5B7C99;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Michelle Apungo</h1>
+
+<p>Psicóloga Clínica | Atención Psicológica Individual</p>
+
+</header>
+
+<nav>
+
+<a href="#">Inicio</a>
+
+<a href="#">Sobre mí</a>
+
+<a href="#">Talleres</a>
+
+<a href="#">Agenda tu cita</a>
+
+<a href="#">Contacto</a>
+
+</nav>
+
+<section class="hero">
+
+<img src="{% static 'imagenes/foto.jpeg' %}" alt="foto">
+
+<div class="texto">
+
+<h2>Bienvenid@</h2>
+
+<p>
+Soy <strong>Michelle Apungo</strong>, Psicóloga Clínica y actualmente continúo mi formación en <strong>Terapias Contextuales</strong>. Mi trabajo está orientado a brindar un espacio seguro, respetuoso y libre de juicios para acompañarte en tu proceso de bienestar emocional.
+</p>
+
+<p>
+Además de la atención psicológica individual, disfruto diseñar y facilitar talleres psicoeducativos enfocados en el desarrollo personal, la regulación emocional, las habilidades sociales y la promoción de la salud mental.
+</p>
+
+<a href="#agenda" class="boton">Agenda una cita</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">¿Qué puedo ofrecerte?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🧠 Psicoterapia</h3>
+<p>
+Acompañamiento psicológico personalizado basado en evidencia científica para favorecer tu bienestar emocional.
+</p>
+</div>
+
+<div class="card">
+<h3>🌿 Terapias Contextuales</h3>
+<p>
+Intervenciones centradas en la aceptación, flexibilidad psicológica y construcción de una vida con sentido.
+</p>
+</div>
+
+<div class="card">
+<h3>👥 Talleres</h3>
+<p>
+Diseño y facilitación de talleres dirigidos a instituciones educativas, empresas, colectivos y comunidad.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="agenda">
+
+<h2 class="titulo">Agenda tu cita</h2>
+
+<div class="formulario">
+
+<form>
+
+<input type="text" placeholder="Nombre completo">
+
+<input type="email" placeholder="Correo electrónico">
+
+<input type="tel" placeholder="Teléfono">
+
+<input type="date">
+
+<textarea rows="5" placeholder="¿Qué te gustaría trabajar en terapia?"></textarea>
+
+<button type="submit">
+Solicitar cita
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Michelle Apungo | Psicóloga Clínica
+</p>
+
+</footer>
+
+</body>
+</html>
